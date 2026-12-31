@@ -36,7 +36,7 @@
 <br/>
 
 <img src="./assets/sections/built.svg" width="100%" alt="04 - What I've Built" />
-<img src="./assets/content/built.svg" width="100%" alt="What I've built: TikTok Shop fulfillment, order & design automation, a seller-dashboard extension, and how I work." />
+<img src="./assets/content/built.svg" width="100%" alt="What I've built: an AI-assisted design pipeline, TikTok Shop fulfillment, order & seller automation, and how I work." />
 
 <br/>
 

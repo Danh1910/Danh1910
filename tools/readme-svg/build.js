@@ -107,28 +107,27 @@ const STACK = [
 
 const BUILT = {
   cards: [
-    { idx: '01', title: 'TikTok Shop Fulfillment', color: C.purple,
+    { idx: '01', title: 'AI-Assisted Design Pipeline', color: C.purple,
+      items: [
+        ['30,000+ personalized orders', 'Print files rendered by Flask + Redis/RQ workers driving Photoshop; ~65% need no manual work.'],
+        ['LLMs only where rules fail', '98% of human-reviewed field matches correct, at about $0.0002 per call.'],
+        ['AI design check', 'Prompts redesigned from 2,587 human-reviewed orders; pass/fail decided in code.'],
+      ],
+      stack: [['Python', '#FFD43B'], ['Redis / RQ', '#FF4438'], ['Claude API', '#D97757'], ['OpenAI API', '#F0F6FC']] },
+    { idx: '02', title: 'TikTok Shop Fulfillment', color: C.cyan,
       items: [
         ['From spec to live deliveries', 'Purchase queue, US warehouse receiving, shipping labels and outbound orders in one flow.'],
         ['Stock ledger', 'Reconciled against the warehouse, with restocking suggestions based on sales velocity.'],
         ['Label service for a partner', 'REST API with hashed keys and a test environment, plus per-order revenue reporting.'],
       ],
       stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['REST API', '#6DB33F'], ['Google Sheets API', '#34A853']] },
-    { idx: '02', title: 'Order & Design Automation', color: C.cyan,
+    { idx: '03', title: 'Order & Seller Automation', color: C.cyan,
       items: [
         ['A 9-hour daily task, gone', 'Every order is routed to the right designer and reviewer automatically, every 30 minutes.'],
-        ['AI design check', 'Prompts redesigned from 2,587 human-reviewed orders; structured output, pass/fail decided in code.'],
-        ['Design rendering service', 'Flask + Redis/RQ driving Photoshop & Illustrator to produce custom designs.'],
-        ['Supplier integrations', 'APIs, webhooks and Google Sheets with duplicate-order protection; tracking & costs flow back on their own.'],
+        ['1–2 hours a day → one click', 'Chrome MV3 extension for sellers, run by a server-side job queue with retry and a circuit breaker.'],
+        ['Supplier integrations', 'APIs, webhooks and Google Sheets; tracking & costs flow back on their own.'],
       ],
-      stack: [['PHP', '#8892BF'], ['Python', '#FFD43B'], ['Flask', '#F0F6FC'], ['Redis / RQ', '#FF4438'], ['Webhooks', '#F0F6FC']] },
-    { idx: '03', title: 'Seller-Dashboard Extension', color: C.cyan,
-      items: [
-        ['1–2 hours a day → one click', 'Chrome MV3 extension that syncs orders, fills tracking and pulls reports.'],
-        ['Server-driven job queue', 'Per-account schedules with acknowledgement and retry.'],
-        ['Circuit breaker', 'Stops a job automatically after repeated login or verification failures.'],
-      ],
-      stack: [['JavaScript', '#F7DF1E'], ['Chrome MV3', '#4285F4'], ['PHP', '#8892BF']] },
+      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['Webhooks', '#F0F6FC'], ['Chrome MV3', '#4285F4']] },
     { idx: '04', title: 'How I Work', color: C.purple,
       items: [
         ['Start from the bottleneck', 'The step someone repeats every day beats the feature nobody asked for.'],
@@ -666,7 +665,7 @@ function buildBuilt() {
     text(noteLines, { x: x + 80, y: ny + 26 + 20, size: 19, lh: 30, color: C.muted, strong: C.text }),
   ].join('\n');
 
-  return doc(ny + nh + 1, "What I've built: TikTok Shop fulfillment, order & design automation, a seller-dashboard extension, and how I work. Most work lives in private company repositories.", `${g.svg}\n${note}`);
+  return doc(ny + nh + 1, "What I've built: an AI-assisted design pipeline, TikTok Shop fulfillment, order & seller automation, and how I work. Most work lives in private company repositories.", `${g.svg}\n${note}`);
 }
 
 // ===========================================================================
