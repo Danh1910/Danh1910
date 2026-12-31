@@ -31,7 +31,7 @@
 <br/>
 
 <img src="./assets/sections/featured.svg" width="100%" alt="03 - Featured Project" />
-<img src="./assets/content/featured.svg" width="100%" alt="Featured project: B2B website & billing platform — built solo from empty repo to production in about a week; 190 tests, PHPStan level 5; Laravel, Filament, MySQL, Resend." />
+<img src="./assets/content/featured.svg" width="100%" alt="Featured project: B2B website & billing platform — from empty repo to production in about a week; 190 tests, PHPStan level 5; Laravel, Filament, MySQL, Resend." />
 
 <br/>
 
@@ -41,19 +41,11 @@
 <br/>
 
 <img src="./assets/sections/built.svg" width="100%" alt="05 - What I've Built" />
-<img src="./assets/content/built.svg" width="100%" alt="What I've built: POD back office, APIs/webhooks/CRON, automation & tooling, and how I work." />
+<img src="./assets/content/built.svg" width="100%" alt="What I've built: TikTok Shop fulfillment, order & design automation, a seller-dashboard extension, and how I work." />
 
 <br/>
 
-<img src="./assets/sections/activity.svg" width="100%" alt="06 - Activity" />
-
-<div align="center">
-  <img src="https://terminal-identity-opal.vercel.app/api?name=Xuan%20Danh&username=Danh1910&role=backend%20%26%20automation&tagline=I%20build%20tools%20that%20kill%20manual%20work&theme=amber/matcha&pattern=grid&showContribs=on&contribTheme=capybara_onsen&contribRange=16w&contribMode=focus&showLangs=on&langCount=5&stats=repos&width=980" width="100%" alt="Xuan Danh - activity card: 1.3k contributions in the last 16 weeks, top languages" />
-</div>
-
-<br/>
-
-<img src="./assets/sections/connect.svg" width="100%" alt="07 - Let's Connect" />
+<img src="./assets/sections/connect.svg" width="100%" alt="06 - Let's Connect" />
 
 <div align="center">
   <a href="https://danh-portfolio-xi.vercel.app/"><img src="https://img.shields.io/badge/See%20my%20portfolio-A855F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>

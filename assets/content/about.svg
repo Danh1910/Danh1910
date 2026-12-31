@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 697" width="1200" height="697" role="img" aria-label="About me: Full-stack Developer (Backend &amp; Automation) in Ho Chi Minh City — 1+ year building a PHP/MySQL back office, integrations and automation for POD e-commerce.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="About me: Full-stack Developer (Backend &amp; Automation) in Ho Chi Minh City — 1+ year building a PHP/MySQL back office, integrations and automation for POD e-commerce.">
   <defs>
     <style>
       .m { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
@@ -46,19 +46,19 @@
 <text class="m" x="833" y="106" font-size="28" fill="#C084FC" font-weight="700">1+ yr</text>
 <text class="m" x="833" y="130" font-size="14" fill="#8B949E">experience</text>
 <rect x="1001" y="66" width="172" height="82" rx="12" fill="#151B23" stroke="#30363D"/>
-<text class="m" x="1019" y="106" font-size="28" fill="#22D3EE" font-weight="700">1,200+</text>
-<text class="m" x="1019" y="130" font-size="14" fill="#8B949E">own commits</text>
+<text class="m" x="1019" y="106" font-size="28" fill="#22D3EE" font-weight="700">9h → 0</text>
+<text class="m" x="1019" y="130" font-size="14" fill="#8B949E">manual work/day</text>
 <rect x="815" y="162" width="172" height="82" rx="12" fill="#151B23" stroke="#30363D"/>
-<text class="m" x="833" y="202" font-size="28" fill="#3FB950" font-weight="700">100s</text>
-<text class="m" x="833" y="226" font-size="14" fill="#8B949E">pages &amp; tables</text>
+<text class="m" x="833" y="202" font-size="28" fill="#3FB950" font-weight="700">5</text>
+<text class="m" x="833" y="226" font-size="14" fill="#8B949E">sales channels</text>
 <rect x="1001" y="162" width="172" height="82" rx="12" fill="#151B23" stroke="#30363D"/>
 <text class="m" x="1019" y="202" font-size="28" fill="#C084FC" font-weight="700">~1 wk</text>
 <text class="m" x="1019" y="226" font-size="14" fill="#8B949E">repo → prod</text>
-<rect x="1" y="283" width="1198" height="413" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
+<rect x="1" y="283" width="1198" height="346" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="31" y="282.3" width="1138" height="1.5" fill="url(#edge)"/>
-<rect x="27" y="311" width="150" height="30" rx="15" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="102" y="330.9" font-size="14" fill="#A855F7" text-anchor="middle">day-to-day</text>
-<text class="s" x="205" y="331" font-size="19" fill="#9DA7B3"><tspan fill="#F0F6FC" font-weight="600">Maintain and extend a large PHP/MySQL back office</tspan> — orders, customers, designs, customization and</text>
-<text class="s" x="205" y="362" font-size="19" fill="#9DA7B3">fulfillment across several marketplaces.</text>
+<rect x="27" y="311" width="150" height="30" rx="15" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="102" y="330.9" font-size="14" fill="#A855F7" text-anchor="middle">back-office</text>
+<text class="s" x="205" y="331" font-size="19" fill="#9DA7B3"><tspan fill="#F0F6FC" font-weight="600">Core developer of the PHP/MySQL back office</tspan> that runs orders, design and fulfillment across Amazon,</text>
+<text class="s" x="205" y="362" font-size="19" fill="#9DA7B3">TikTok Shop, Shopify, Etsy and Walmart.</text>
 <path d="M27 389.5H1173" stroke="#21262D"/>
 <rect x="27" y="409" width="150" height="30" rx="15" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.5"/><text class="m" x="102" y="428.9" font-size="14" fill="#22D3EE" text-anchor="middle">integrations</text>
 <text class="s" x="205" y="429" font-size="19" fill="#9DA7B3"><tspan fill="#F0F6FC" font-weight="600">Marketplace &amp; supplier APIs, webhooks, CRON jobs</tspan> and browser extensions that keep orders, tracking</text>
@@ -69,7 +69,4 @@
 <path d="M27 554.5H1173" stroke="#21262D"/>
 <rect x="27" y="574" width="150" height="30" rx="15" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.5"/><text class="m" x="102" y="593.9" font-size="14" fill="#22D3EE" text-anchor="middle">automation</text>
 <text class="s" x="205" y="594" font-size="19" fill="#9DA7B3">Find the manual, repeated task —<tspan fill="#F0F6FC" font-weight="600"> turn it into a tool nobody has to think about again</tspan>.</text>
-<path d="M27 621.5H1173" stroke="#21262D"/>
-<rect x="27" y="641" width="150" height="30" rx="15" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="102" y="660.9" font-size="14" fill="#A855F7" text-anchor="middle">learning</text>
-<text class="s" x="205" y="661" font-size="19" fill="#9DA7B3">System design · query performance tuning · cleaner service boundaries.</text>
 </svg>

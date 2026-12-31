@@ -34,8 +34,7 @@ const SECTIONS = [
   ['featured', '03', 'Featured Project', '~/featured/billing-platform'],
   ['stack', '04', 'Tech Stack', '~/stack.json'],
   ['built', '05', "What I've Built", '~/projects/'],
-  ['activity', '06', 'Activity', '~/activity.log'],
-  ['connect', '07', "Let's Connect", '~/connect.sh'],
+  ['connect', '06', "Let's Connect", '~/connect.sh'],
 ];
 
 const ABOUT = {
@@ -47,16 +46,15 @@ const ABOUT = {
   ],
   stats: [
     ['1+ yr', 'experience', C.violet],
-    ['1,200+', 'own commits', C.cyan],
-    ['100s', 'pages & tables', C.green],
+    ['9h → 0', 'manual work/day', C.cyan],
+    ['5', 'sales channels', C.green],
     ['~1 wk', 'repo → prod', C.violet],
   ],
   rows: [
-    ['day-to-day', '**Maintain and extend a large PHP/MySQL back office** — orders, customers, designs, customization and fulfillment across several marketplaces.', C.purple],
+    ['back-office', '**Core developer of the PHP/MySQL back office** that runs orders, design and fulfillment across Amazon, TikTok Shop, Shopify, Etsy and Walmart.', C.purple],
     ['integrations', '**Marketplace & supplier APIs, webhooks, CRON jobs** and browser extensions that keep orders, tracking and designs in sync.', C.cyan],
     ['full-slice', 'Database design & stored procedures → business logic → **admin dashboards & BI reporting**.', C.purple],
     ['automation', 'Find the manual, repeated task — **turn it into a tool nobody has to think about again**.', C.cyan],
-    ['learning', 'System design · query performance tuning · cleaner service boundaries.', C.purple],
   ],
 };
 
@@ -73,9 +71,9 @@ const SERVICES = [
 
 const FEATURED = {
   title: 'B2B Website & Billing Platform',
-  subtitle: 'A company website plus **monthly client billing** for a US-based e-commerce operations company — built solo, **from an empty repo to live customers in about a week**.',
+  subtitle: 'A company website plus **monthly client billing** for a US-based e-commerce operations company — designed and delivered with AI-assisted development, **from an empty repo to production in about a week**.',
   stats: [
-    ['role', 'solo dev', C.violet],
+    ['role', 'end-to-end', C.violet],
     ['repo → production', '~1 week', C.cyan],
     ['tests', '190 passing', C.green],
     ['static analysis', 'PHPStan L5', C.violet],
@@ -109,29 +107,28 @@ const STACK = [
 
 const BUILT = {
   cards: [
-    { idx: '01', title: 'POD Back Office', color: C.purple,
+    { idx: '01', title: 'TikTok Shop Fulfillment', color: C.purple,
       items: [
-        ['Orders & fulfillment', 'Per-marketplace order screens, imports, supplier exports and a tracking audit.'],
-        ['Design team workflow', 'Rule-based designer assignment, design rules per SKU, KPI dashboards.'],
-        ['Product customization', 'Decodes storefront personalization data so production gets the exact text & images.'],
-        ['Earnings & reporting', 'Fees from fulfillment webhooks, plus order and advertising dashboards.'],
+        ['From spec to live deliveries', 'Purchase queue, US warehouse receiving, shipping labels and outbound orders in one flow.'],
+        ['Stock ledger', 'Reconciled against the warehouse, with restocking suggestions based on sales velocity.'],
+        ['Label service for a partner', 'REST API with hashed keys and a test environment, plus per-order revenue reporting.'],
       ],
-      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['jQuery', '#4FA3E0'], ['Nginx', '#2FBF71'], ['Docker', '#2496ED']] },
-    { idx: '02', title: 'APIs, Webhooks & CRON', color: C.cyan,
+      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['REST API', '#6DB33F'], ['Google Sheets API', '#34A853']] },
+    { idx: '02', title: 'Order & Design Automation', color: C.cyan,
       items: [
-        ['Marketplace & supplier integrations', 'Storefront APIs, fulfillment webhooks for status, tracking & fees.'],
-        ['Database-driven CRON scheduler', 'Jobs defined in the DB, each in its own process: SLA, ship-by & tracking alerts.'],
-        ['Message & email pipelines', 'Buyer messages and email threads pulled into one internal inbox.'],
-        ['Internal APIs', 'Endpoints that extensions and tools call to sync orders, tracking & reports.'],
+        ['A 9-hour daily task, gone', 'Every order is routed to the right designer and reviewer automatically, every 30 minutes.'],
+        ['AI design check', 'Prompts redesigned from 2,587 human-reviewed orders; structured output, pass/fail decided in code.'],
+        ['Design rendering service', 'Flask + Redis/RQ driving Photoshop & Illustrator to produce custom designs.'],
+        ['Supplier integrations', 'APIs, webhooks and Google Sheets with duplicate-order protection; tracking & costs flow back on their own.'],
       ],
-      stack: [['REST API', '#6DB33F'], ['Webhooks', '#F0F6FC'], ['CRON', '#22D3EE'], ['Shopify GraphQL', '#7AB55C']] },
-    { idx: '03', title: 'Automation & Tooling', color: C.cyan,
+      stack: [['PHP', '#8892BF'], ['Python', '#FFD43B'], ['Flask', '#F0F6FC'], ['Redis / RQ', '#FF4438'], ['Webhooks', '#F0F6FC']] },
+    { idx: '03', title: 'Seller-Dashboard Extension', color: C.cyan,
       items: [
-        ['Seller-dashboard extension (MV3)', 'Syncs orders, fills tracking, pulls reports and runs queued jobs — only while the browser is idle.'],
-        ['Design rendering pipeline', 'Flask + Redis/RQ driving Photoshop & Illustrator: text swaps, face-aware crops, background removal, AI upscaling → Google Drive.'],
-        ['Bulk data-entry tooling', 'Python tools that turn an afternoon of product setup into a single run.'],
+        ['1–2 hours a day → one click', 'Chrome MV3 extension that syncs orders, fills tracking and pulls reports.'],
+        ['Server-driven job queue', 'Per-account schedules with acknowledgement and retry.'],
+        ['Circuit breaker', 'Stops a job automatically after repeated login or verification failures.'],
       ],
-      stack: [['Python', '#FFD43B'], ['Flask', '#F0F6FC'], ['Redis / RQ', '#FF4438'], ['JavaScript', '#F7DF1E'], ['Chrome MV3', '#4285F4'], ['Photoshop scripting', '#31A8FF']] },
+      stack: [['JavaScript', '#F7DF1E'], ['Chrome MV3', '#4285F4'], ['PHP', '#8892BF']] },
     { idx: '04', title: 'How I Work', color: C.purple,
       items: [
         ['Start from the bottleneck', 'The step someone repeats every day beats the feature nobody asked for.'],
@@ -572,7 +569,7 @@ function buildFeatured() {
   cy += chips.h + pad;
 
   out.unshift(card(x, top, w, cy - top));
-  return doc(cy + 1, 'Featured project: B2B website & billing platform — built solo from empty repo to production in about a week; 190 tests, PHPStan level 5; Laravel, Filament, MySQL, Resend.', out.join('\n'));
+  return doc(cy + 1, 'Featured project: B2B website & billing platform — from empty repo to production in about a week; 190 tests, PHPStan level 5; Laravel, Filament, MySQL, Resend.', out.join('\n'));
 }
 
 // ===========================================================================
@@ -669,7 +666,7 @@ function buildBuilt() {
     text(noteLines, { x: x + 80, y: ny + 26 + 20, size: 19, lh: 30, color: C.muted, strong: C.text }),
   ].join('\n');
 
-  return doc(ny + nh + 1, "What I've built: POD back office, APIs/webhooks/CRON, automation & tooling, and how I work. Most work lives in private company repositories.", `${g.svg}\n${note}`);
+  return doc(ny + nh + 1, "What I've built: TikTok Shop fulfillment, order & design automation, a seller-dashboard extension, and how I work. Most work lives in private company repositories.", `${g.svg}\n${note}`);
 }
 
 // ===========================================================================
