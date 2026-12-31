@@ -32,8 +32,8 @@ const SECTIONS = [
   ['about', '01', 'About Me', '~/about.yml'],
   ['services', '02', 'What I Can Build for You', '~/services.md'],
   ['featured', '03', 'Featured Project', '~/featured/billing-platform'],
-  ['stack', '04', 'Tech Stack', '~/stack.json'],
-  ['built', '05', "What I've Built", '~/projects/'],
+  ['built', '04', "What I've Built", '~/projects/'],
+  ['stack', '05', 'Tech Stack', '~/stack.json'],
   ['connect', '06', "Let's Connect", '~/connect.sh'],
 ];
 

@@ -35,13 +35,13 @@
 
 <br/>
 
-<img src="./assets/sections/stack.svg" width="100%" alt="04 - Tech Stack" />
-<img src="./assets/content/stack.svg" width="100%" alt="Tech stack: PHP, Laravel, Python, Flask, JavaScript, jQuery, Tailwind, Bootstrap, React, MySQL, Redis, SQLite, Docker, Nginx, Git, GitHub, GitLab, Postman, Photoshop, Figma." />
+<img src="./assets/sections/built.svg" width="100%" alt="04 - What I've Built" />
+<img src="./assets/content/built.svg" width="100%" alt="What I've built: TikTok Shop fulfillment, order & design automation, a seller-dashboard extension, and how I work." />
 
 <br/>
 
-<img src="./assets/sections/built.svg" width="100%" alt="05 - What I've Built" />
-<img src="./assets/content/built.svg" width="100%" alt="What I've built: TikTok Shop fulfillment, order & design automation, a seller-dashboard extension, and how I work." />
+<img src="./assets/sections/stack.svg" width="100%" alt="05 - Tech Stack" />
+<img src="./assets/content/stack.svg" width="100%" alt="Tech stack: PHP, Laravel, Python, Flask, JavaScript, jQuery, Tailwind, Bootstrap, React, MySQL, Redis, SQLite, Docker, Nginx, Git, GitHub, GitLab, Postman, Photoshop, Figma." />
 
 <br/>
 
