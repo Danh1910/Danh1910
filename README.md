@@ -22,7 +22,7 @@
 <br/>
 
 <img src="./assets/sections/services.svg" width="100%" alt="02 - What I Can Build for You" />
-<img src="./assets/content/services.svg" width="100%" alt="What I can build: e-commerce back offices, integrations & scheduled jobs, automation & browser extensions, customer portals live on the web." />
+<img src="./assets/content/services.svg" width="100%" alt="What I can build: e-commerce back offices, integrations & scheduled jobs, automation & browser extensions, AI features in real workflows." />
 
 <div align="center">
   <a href="https://www.linkedin.com/in/danh-tr%E1%BA%A7n-a12784333/"><img src="https://img.shields.io/badge/Have%20a%20project%20in%20mind%3F%20Let%27s%20talk-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="Have a project in mind? Let's talk" /></a>
@@ -31,12 +31,12 @@
 <br/>
 
 <img src="./assets/sections/featured.svg" width="100%" alt="03 - Featured Project" />
-<img src="./assets/content/featured.svg" width="100%" alt="Featured project: B2B website & billing platform — from empty repo to production in about a week; 190 tests, PHPStan level 5; Laravel, Filament, MySQL, Resend." />
+<img src="./assets/content/featured.svg" width="100%" alt="Featured project: AI-assisted design pipeline — 30,000+ personalized orders processed, about 65% with no manual work; Python, Flask, Redis/RQ, Claude and OpenAI APIs, Photoshop." />
 
 <br/>
 
 <img src="./assets/sections/built.svg" width="100%" alt="04 - What I've Built" />
-<img src="./assets/content/built.svg" width="100%" alt="What I've built: an AI-assisted design pipeline, TikTok Shop fulfillment, order & seller automation, and how I work." />
+<img src="./assets/content/built.svg" width="100%" alt="What I've built: TikTok Shop fulfillment, order assignment & supplier integrations, a seller-dashboard extension, and how I work." />
 
 <br/>
 

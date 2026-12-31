@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 544" width="1200" height="544" role="img" aria-label="What I can build: e-commerce back offices, integrations &amp; scheduled jobs, automation &amp; browser extensions, customer portals live on the web.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 544" width="1200" height="544" role="img" aria-label="What I can build: e-commerce back offices, integrations &amp; scheduled jobs, automation &amp; browser extensions, AI features in real workflows.">
   <defs>
     <style>
       .m { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
@@ -53,11 +53,11 @@
 <rect x="611" y="283" width="588" height="260" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="641" y="282.3" width="528" height="1.5" fill="url(#edge)"/>
 <rect x="641" y="313" width="46" height="46" rx="12" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.55"/><text class="m" x="664" y="342" font-size="17" fill="#A855F7" font-weight="700" text-anchor="middle">04</text>
-<text class="m" x="705" y="344" font-size="22" fill="#F0F6FC" font-weight="700">Customer portals, live on the web</text>
-<text class="s" x="641" y="397" font-size="19" fill="#9DA7B3">Sign-up,<tspan fill="#F0F6FC" font-weight="600"> PDF invoices by email</tspan>, payment tracking —</text>
-<text class="s" x="641" y="427" font-size="19" fill="#9DA7B3">taken all the way to production: hosting, domain, email,</text>
-<text class="s" x="641" y="457" font-size="19" fill="#9DA7B3">safe deploys.</text>
-<rect x="641" y="485" width="61.6" height="28" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="671.8" y="503.9" font-size="14" fill="#A855F7" text-anchor="middle">auth</text>
-<rect x="710.6" y="485" width="86.8" height="28" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="754" y="503.9" font-size="14" fill="#A855F7" text-anchor="middle">billing</text>
-<rect x="805.4" y="485" width="78.4" height="28" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="844.6" y="503.9" font-size="14" fill="#A855F7" text-anchor="middle">deploy</text>
+<text class="m" x="705" y="344" font-size="22" fill="#F0F6FC" font-weight="700">AI features in real workflows</text>
+<text class="s" x="641" y="397" font-size="19" fill="#9DA7B3">LLM steps added<tspan fill="#F0F6FC" font-weight="600"> only where rules fail</tspan> — with</text>
+<text class="s" x="641" y="427" font-size="19" fill="#9DA7B3">constrained answers, human review, accuracy logs and a</text>
+<text class="s" x="641" y="457" font-size="19" fill="#9DA7B3">known cost per call.</text>
+<rect x="641" y="485" width="53.2" height="28" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="667.6" y="503.9" font-size="14" fill="#A855F7" text-anchor="middle">llm</text>
+<rect x="702.2" y="485" width="112" height="28" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="758.2" y="503.9" font-size="14" fill="#A855F7" text-anchor="middle">guardrails</text>
+<rect x="822.2" y="485" width="61.6" height="28" rx="14" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="853" y="503.9" font-size="14" fill="#A855F7" text-anchor="middle">cost</text>
 </svg>

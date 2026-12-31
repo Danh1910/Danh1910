@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1120" width="1200" height="1120" role="img" aria-label="What I've built: an AI-assisted design pipeline, TikTok Shop fulfillment, order &amp; seller automation, and how I work. Most work lives in private company repositories.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1120" width="1200" height="1120" role="img" aria-label="What I've built: TikTok Shop fulfillment, order assignment &amp; supplier integrations, a seller-dashboard extension, and how I work. Most work lives in private company repositories.">
   <defs>
     <style>
       .m { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
@@ -23,63 +23,61 @@
 <rect x="1" y="1" width="588" height="463" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="31" y="0.3" width="528" height="1.5" fill="url(#edge)"/>
 <rect x="31" y="31" width="46" height="46" rx="12" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.55"/><text class="m" x="54" y="60" font-size="17" fill="#A855F7" font-weight="700" text-anchor="middle">01</text>
-<text class="m" x="95" y="62" font-size="22" fill="#F0F6FC" font-weight="700">AI-Assisted Design Pipeline</text>
+<text class="m" x="95" y="62" font-size="22" fill="#F0F6FC" font-weight="700">TikTok Shop Fulfillment</text>
 <rect x="31" y="103" width="8" height="8" rx="2" fill="#A855F7"/>
-<text class="s" x="51" y="115" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">30,000+ personalized orders</tspan></text>
-<text class="s" x="51" y="143" font-size="17" fill="#9DA7B3">Print files rendered by Flask + Redis/RQ workers driving</text>
-<text class="s" x="51" y="170" font-size="17" fill="#9DA7B3">Photoshop; ~65% need no manual work.</text>
+<text class="s" x="51" y="115" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">From spec to live deliveries</tspan></text>
+<text class="s" x="51" y="143" font-size="17" fill="#9DA7B3">Purchase queue, US warehouse receiving, shipping labels and</text>
+<text class="s" x="51" y="170" font-size="17" fill="#9DA7B3">outbound orders in one flow.</text>
 <rect x="31" y="201" width="8" height="8" rx="2" fill="#A855F7"/>
-<text class="s" x="51" y="213" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">LLMs only where rules fail</tspan></text>
-<text class="s" x="51" y="241" font-size="17" fill="#9DA7B3">98% of human-reviewed field matches correct, at about</text>
-<text class="s" x="51" y="268" font-size="17" fill="#9DA7B3">$0.0002 per call.</text>
+<text class="s" x="51" y="213" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Stock ledger</tspan></text>
+<text class="s" x="51" y="241" font-size="17" fill="#9DA7B3">Reconciled against the warehouse, with restocking</text>
+<text class="s" x="51" y="268" font-size="17" fill="#9DA7B3">suggestions based on sales velocity.</text>
 <rect x="31" y="299" width="8" height="8" rx="2" fill="#A855F7"/>
-<text class="s" x="51" y="311" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">AI design check</tspan></text>
-<text class="s" x="51" y="339" font-size="17" fill="#9DA7B3">Prompts redesigned from 2,587 human-reviewed orders;</text>
-<text class="s" x="51" y="366" font-size="17" fill="#9DA7B3">pass/fail decided in code.</text>
-<rect x="31" y="402" width="92.4" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="47" cy="418" r="5" fill="#FFD43B"/><text class="m" x="59" y="422.9" font-size="14" fill="#C9D1D9">Python</text>
-<rect x="131.4" y="402" width="126" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="147.4" cy="418" r="5" fill="#FF4438"/><text class="m" x="159.4" y="422.9" font-size="14" fill="#C9D1D9">Redis / RQ</text>
-<rect x="265.4" y="402" width="126" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="281.4" cy="418" r="5" fill="#D97757"/><text class="m" x="293.4" y="422.9" font-size="14" fill="#C9D1D9">Claude API</text>
-<rect x="399.4" y="402" width="126" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="415.4" cy="418" r="5" fill="#F0F6FC"/><text class="m" x="427.4" y="422.9" font-size="14" fill="#C9D1D9">OpenAI API</text>
+<text class="s" x="51" y="311" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Label service for a partner</tspan></text>
+<text class="s" x="51" y="339" font-size="17" fill="#9DA7B3">REST API with hashed keys and a test environment, plus</text>
+<text class="s" x="51" y="366" font-size="17" fill="#9DA7B3">per-order revenue reporting.</text>
+<rect x="31" y="402" width="67.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="47" cy="418" r="5" fill="#8892BF"/><text class="m" x="59" y="422.9" font-size="14" fill="#C9D1D9">PHP</text>
+<rect x="106.2" y="402" width="84" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="122.2" cy="418" r="5" fill="#5FA8E0"/><text class="m" x="134.2" y="422.9" font-size="14" fill="#C9D1D9">MySQL</text>
+<rect x="198.2" y="402" width="109.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="214.2" cy="418" r="5" fill="#6DB33F"/><text class="m" x="226.2" y="422.9" font-size="14" fill="#C9D1D9">REST API</text>
+<rect x="315.4" y="402" width="184.8" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="331.4" cy="418" r="5" fill="#34A853"/><text class="m" x="343.4" y="422.9" font-size="14" fill="#C9D1D9">Google Sheets API</text>
 <rect x="611" y="1" width="588" height="463" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="641" y="0.3" width="528" height="1.5" fill="url(#edge)"/>
 <rect x="641" y="31" width="46" height="46" rx="12" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text class="m" x="664" y="60" font-size="17" fill="#22D3EE" font-weight="700" text-anchor="middle">02</text>
-<text class="m" x="705" y="62" font-size="22" fill="#F0F6FC" font-weight="700">TikTok Shop Fulfillment</text>
+<text class="m" x="705" y="62" font-size="22" fill="#F0F6FC" font-weight="700">Orders &amp; Suppliers</text>
 <rect x="641" y="103" width="8" height="8" rx="2" fill="#22D3EE"/>
-<text class="s" x="661" y="115" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">From spec to live deliveries</tspan></text>
-<text class="s" x="661" y="143" font-size="17" fill="#9DA7B3">Purchase queue, US warehouse receiving, shipping labels and</text>
-<text class="s" x="661" y="170" font-size="17" fill="#9DA7B3">outbound orders in one flow.</text>
+<text class="s" x="661" y="115" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">A 9-hour daily task, gone</tspan></text>
+<text class="s" x="661" y="143" font-size="17" fill="#9DA7B3">Every order is routed to the right designer and reviewer</text>
+<text class="s" x="661" y="170" font-size="17" fill="#9DA7B3">automatically, every 30 minutes.</text>
 <rect x="641" y="201" width="8" height="8" rx="2" fill="#22D3EE"/>
-<text class="s" x="661" y="213" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Stock ledger</tspan></text>
-<text class="s" x="661" y="241" font-size="17" fill="#9DA7B3">Reconciled against the warehouse, with restocking</text>
-<text class="s" x="661" y="268" font-size="17" fill="#9DA7B3">suggestions based on sales velocity.</text>
+<text class="s" x="661" y="213" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Supplier integrations</tspan></text>
+<text class="s" x="661" y="241" font-size="17" fill="#9DA7B3">APIs, webhooks and Google Sheets with duplicate-order</text>
+<text class="s" x="661" y="268" font-size="17" fill="#9DA7B3">protection; tracking &amp; costs flow back.</text>
 <rect x="641" y="299" width="8" height="8" rx="2" fill="#22D3EE"/>
-<text class="s" x="661" y="311" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Label service for a partner</tspan></text>
-<text class="s" x="661" y="339" font-size="17" fill="#9DA7B3">REST API with hashed keys and a test environment, plus</text>
-<text class="s" x="661" y="366" font-size="17" fill="#9DA7B3">per-order revenue reporting.</text>
+<text class="s" x="661" y="311" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Database-driven CRON scheduler</tspan></text>
+<text class="s" x="661" y="339" font-size="17" fill="#9DA7B3">Jobs managed from an admin page: SLA, ship-by &amp; tracking</text>
+<text class="s" x="661" y="366" font-size="17" fill="#9DA7B3">alerts.</text>
 <rect x="641" y="402" width="67.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="657" cy="418" r="5" fill="#8892BF"/><text class="m" x="669" y="422.9" font-size="14" fill="#C9D1D9">PHP</text>
 <rect x="716.2" y="402" width="84" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="732.2" cy="418" r="5" fill="#5FA8E0"/><text class="m" x="744.2" y="422.9" font-size="14" fill="#C9D1D9">MySQL</text>
-<rect x="808.2" y="402" width="109.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="824.2" cy="418" r="5" fill="#6DB33F"/><text class="m" x="836.2" y="422.9" font-size="14" fill="#C9D1D9">REST API</text>
-<rect x="925.4" y="402" width="184.8" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="941.4" cy="418" r="5" fill="#34A853"/><text class="m" x="953.4" y="422.9" font-size="14" fill="#C9D1D9">Google Sheets API</text>
+<rect x="808.2" y="402" width="109.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="824.2" cy="418" r="5" fill="#F0F6FC"/><text class="m" x="836.2" y="422.9" font-size="14" fill="#C9D1D9">Webhooks</text>
+<rect x="925.4" y="402" width="75.6" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="941.4" cy="418" r="5" fill="#22D3EE"/><text class="m" x="953.4" y="422.9" font-size="14" fill="#C9D1D9">CRON</text>
 <rect x="1" y="486" width="588" height="507" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="31" y="485.3" width="528" height="1.5" fill="url(#edge)"/>
 <rect x="31" y="516" width="46" height="46" rx="12" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text class="m" x="54" y="545" font-size="17" fill="#22D3EE" font-weight="700" text-anchor="middle">03</text>
-<text class="m" x="95" y="547" font-size="22" fill="#F0F6FC" font-weight="700">Order &amp; Seller Automation</text>
+<text class="m" x="95" y="547" font-size="22" fill="#F0F6FC" font-weight="700">Seller-Dashboard Extension</text>
 <rect x="31" y="588" width="8" height="8" rx="2" fill="#22D3EE"/>
-<text class="s" x="51" y="600" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">A 9-hour daily task, gone</tspan></text>
-<text class="s" x="51" y="628" font-size="17" fill="#9DA7B3">Every order is routed to the right designer and reviewer</text>
-<text class="s" x="51" y="655" font-size="17" fill="#9DA7B3">automatically, every 30 minutes.</text>
+<text class="s" x="51" y="600" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">1–2 hours a day → one click</tspan></text>
+<text class="s" x="51" y="628" font-size="17" fill="#9DA7B3">Chrome MV3 extension that syncs orders, fills tracking and</text>
+<text class="s" x="51" y="655" font-size="17" fill="#9DA7B3">pulls reports.</text>
 <rect x="31" y="686" width="8" height="8" rx="2" fill="#22D3EE"/>
-<text class="s" x="51" y="698" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">1–2 hours a day → one click</tspan></text>
-<text class="s" x="51" y="726" font-size="17" fill="#9DA7B3">Chrome MV3 extension for sellers, run by a server-side job</text>
-<text class="s" x="51" y="753" font-size="17" fill="#9DA7B3">queue with retry and a circuit breaker.</text>
-<rect x="31" y="784" width="8" height="8" rx="2" fill="#22D3EE"/>
-<text class="s" x="51" y="796" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Supplier integrations</tspan></text>
-<text class="s" x="51" y="824" font-size="17" fill="#9DA7B3">APIs, webhooks and Google Sheets; tracking &amp; costs flow</text>
-<text class="s" x="51" y="851" font-size="17" fill="#9DA7B3">back on their own.</text>
-<rect x="31" y="931" width="67.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="47" cy="947" r="5" fill="#8892BF"/><text class="m" x="59" y="951.9" font-size="14" fill="#C9D1D9">PHP</text>
-<rect x="106.2" y="931" width="84" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="122.2" cy="947" r="5" fill="#5FA8E0"/><text class="m" x="134.2" y="951.9" font-size="14" fill="#C9D1D9">MySQL</text>
-<rect x="198.2" y="931" width="109.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="214.2" cy="947" r="5" fill="#F0F6FC"/><text class="m" x="226.2" y="951.9" font-size="14" fill="#C9D1D9">Webhooks</text>
-<rect x="315.4" y="931" width="126" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="331.4" cy="947" r="5" fill="#4285F4"/><text class="m" x="343.4" y="951.9" font-size="14" fill="#C9D1D9">Chrome MV3</text>
+<text class="s" x="51" y="698" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Server-driven job queue</tspan></text>
+<text class="s" x="51" y="726" font-size="17" fill="#9DA7B3">Per-account schedules with acknowledgement and retry.</text>
+<rect x="31" y="757" width="8" height="8" rx="2" fill="#22D3EE"/>
+<text class="s" x="51" y="769" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Circuit breaker</tspan></text>
+<text class="s" x="51" y="797" font-size="17" fill="#9DA7B3">Stops a job automatically after repeated login or verification</text>
+<text class="s" x="51" y="824" font-size="17" fill="#9DA7B3">failures.</text>
+<rect x="31" y="931" width="126" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="47" cy="947" r="5" fill="#F7DF1E"/><text class="m" x="59" y="951.9" font-size="14" fill="#C9D1D9">JavaScript</text>
+<rect x="165" y="931" width="126" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="181" cy="947" r="5" fill="#4285F4"/><text class="m" x="193" y="951.9" font-size="14" fill="#C9D1D9">Chrome MV3</text>
+<rect x="299" y="931" width="67.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="315" cy="947" r="5" fill="#8892BF"/><text class="m" x="327" y="951.9" font-size="14" fill="#C9D1D9">PHP</text>
 <rect x="611" y="486" width="588" height="507" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="641" y="485.3" width="528" height="1.5" fill="url(#edge)"/>
 <rect x="641" y="516" width="46" height="46" rx="12" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.55"/><text class="m" x="664" y="545" font-size="17" fill="#A855F7" font-weight="700" text-anchor="middle">04</text>

@@ -52,8 +52,8 @@
 <text class="m" x="833" y="202" font-size="28" fill="#3FB950" font-weight="700">5</text>
 <text class="m" x="833" y="226" font-size="14" fill="#8B949E">sales channels</text>
 <rect x="1001" y="162" width="172" height="82" rx="12" fill="#151B23" stroke="#30363D"/>
-<text class="m" x="1019" y="202" font-size="28" fill="#C084FC" font-weight="700">~1 wk</text>
-<text class="m" x="1019" y="226" font-size="14" fill="#8B949E">repo → prod</text>
+<text class="m" x="1019" y="202" font-size="28" fill="#C084FC" font-weight="700">30k+</text>
+<text class="m" x="1019" y="226" font-size="14" fill="#8B949E">orders processed</text>
 <rect x="1" y="283" width="1198" height="346" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="31" y="282.3" width="1138" height="1.5" fill="url(#edge)"/>
 <rect x="27" y="311" width="150" height="30" rx="15" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.5"/><text class="m" x="102" y="330.9" font-size="14" fill="#A855F7" text-anchor="middle">back-office</text>

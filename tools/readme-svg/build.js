@@ -31,7 +31,7 @@ const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvet
 const SECTIONS = [
   ['about', '01', 'About Me', '~/about.yml'],
   ['services', '02', 'What I Can Build for You', '~/services.md'],
-  ['featured', '03', 'Featured Project', '~/featured/billing-platform'],
+  ['featured', '03', 'Featured Project', '~/featured/design-pipeline'],
   ['built', '04', "What I've Built", '~/projects/'],
   ['stack', '05', 'Tech Stack', '~/stack.json'],
   ['connect', '06', "Let's Connect", '~/connect.sh'],
@@ -48,7 +48,7 @@ const ABOUT = {
     ['1+ yr', 'experience', C.violet],
     ['9h → 0', 'manual work/day', C.cyan],
     ['5', 'sales channels', C.green],
-    ['~1 wk', 'repo → prod', C.violet],
+    ['30k+', 'orders processed', C.violet],
   ],
   rows: [
     ['back-office', '**Core developer of the PHP/MySQL back office** that runs orders, design and fulfillment across Amazon, TikTok Shop, Shopify, Etsy and Walmart.', C.purple],
@@ -65,35 +65,35 @@ const SERVICES = [
     body: 'Marketplaces, suppliers and internal tools connected through **APIs and webhooks**, plus CRON jobs and alerts that run on their own.' },
   { idx: '03', title: 'Automation & browser extensions', color: C.cyan, tags: ['chrome-mv3', 'pipelines', 'queues'],
     body: 'Extensions inside seller dashboards and background pipelines that turn **hours of repetitive work into one click**.' },
-  { idx: '04', title: 'Customer portals, live on the web', color: C.purple, tags: ['auth', 'billing', 'deploy'],
-    body: 'Sign-up, **PDF invoices by email**, payment tracking — taken all the way to production: hosting, domain, email, safe deploys.' },
+  { idx: '04', title: 'AI features in real workflows', color: C.purple, tags: ['llm', 'guardrails', 'cost'],
+    body: 'LLM steps added **only where rules fail** — with constrained answers, human review, accuracy logs and a known cost per call.' },
 ];
 
 const FEATURED = {
-  title: 'B2B Website & Billing Platform',
-  subtitle: 'A company website plus **monthly client billing** for a US-based e-commerce operations company — designed and delivered with AI-assisted development, **from an empty repo to production in about a week**.',
+  title: 'AI-Assisted Design Pipeline',
+  subtitle: 'Turns personalized orders into **print-ready files**: reads the customer\'s request, picks the Photoshop template, swaps text and photos, and calls an **LLM only when rules cannot decide**.',
   stats: [
-    ['role', 'end-to-end', C.violet],
-    ['repo → production', '~1 week', C.cyan],
-    ['tests', '190 passing', C.green],
-    ['static analysis', 'PHPStan L5', C.violet],
-    ['languages', 'VI · EN', C.cyan],
+    ['orders processed', '30,000+', C.violet],
+    ['no manual work', '~65%', C.cyan],
+    ['matches correct', '122 / 124', C.green],
+    ['cost per LLM call', '~$0.0002', C.violet],
+    ['LLM failover', '2 vendors', C.cyan],
   ],
   features: [
-    ['surfaces', '3 surfaces, 1 codebase', C.violet, ['Public website (VI / EN)', 'Customer portal & invoice history', 'Admin panel & subscriptions']],
-    ['billing', 'Billing workflow', C.cyan, ['Every status change recorded', 'Issued invoices are locked', 'Voided with a reason, never deleted']],
-    ['delivery', 'Invoice delivery', C.green, ['PDF invoice emailed via Resend', 'Sent from a managed queue', 'Idempotent — never sent twice']],
-    ['security', 'Security & audit', C.violet, ['Per-customer data isolation', 'Click-wrap ToS with time & IP', 'Login throttling, activity & email logs']],
-    ['infra', 'Production setup', C.cyan, ['Isolated demo & prod databases', 'Branch-based auto-deploys', 'Custom domain, SPF / DKIM email']],
-    ['quality', 'Quality bar', C.green, ['190 automated tests', 'PHPStan level 5, one command', 'Runbooks & code-reading guide']],
+    ['render', 'Photoshop rendering', C.violet, ['Flask API + Redis/RQ workers', 'Separate render & upload queues', 'Files delivered to Google Drive']],
+    ['photos', 'Customer photos', C.cyan, ['Face detection & cropping', 'Background removal', 'AI upscaling']],
+    ['llm', 'LLMs where rules fail', C.green, ['Matches renamed form fields', 'Picks the right template', 'Says so when it is not sure']],
+    ['guardrails', 'Guardrails', C.violet, ['Answers limited to valid options', 'Dry-run mode before going live', 'Human review always on']],
+    ['measure', 'Measured in production', C.cyan, ['Accuracy vs. approved orders', 'Cost logged per call', 'Answers cached and reused']],
+    ['vision', 'AI design check', C.green, ['Compares design with request', 'Prompts from 2,587 reviews', 'Pass / fail decided in code']],
   ],
   lifecycle: {
-    main: [['Draft', C.gray], ['Sent', C.blue], ['Pending verification', C.amber]],
-    ends: [['Paid', C.green], ['Rejected', C.red], ['Void', C.dim]],
+    main: [['Order in', C.gray], ['Match data', C.blue], ['Render', C.amber]],
+    ends: [['Completed', C.green], ['Needs review', C.red], ['Retry', C.dim]],
   },
   stack: [
-    ['PHP 8.5', '#8892BF'], ['Laravel 13', '#FF2D20'], ['Filament', '#FDAE4B'], ['Tailwind v4', '#38BDF8'], ['Alpine.js', '#8BC0D0'],
-    ['MySQL 8.4', '#5FA8E0'], ['Docker', '#2496ED'], ['Laravel Cloud', '#FF2D20'], ['Resend', '#F0F6FC'],
+    ['Python', '#FFD43B'], ['Flask', '#F0F6FC'], ['Redis / RQ', '#FF4438'], ['Claude API', '#D97757'], ['OpenAI API', '#F0F6FC'],
+    ['Photoshop scripting', '#31A8FF'], ['PHP', '#8892BF'], ['MySQL', '#5FA8E0'],
   ],
 };
 
@@ -107,27 +107,27 @@ const STACK = [
 
 const BUILT = {
   cards: [
-    { idx: '01', title: 'AI-Assisted Design Pipeline', color: C.purple,
-      items: [
-        ['30,000+ personalized orders', 'Print files rendered by Flask + Redis/RQ workers driving Photoshop; ~65% need no manual work.'],
-        ['LLMs only where rules fail', '98% of human-reviewed field matches correct, at about $0.0002 per call.'],
-        ['AI design check', 'Prompts redesigned from 2,587 human-reviewed orders; pass/fail decided in code.'],
-      ],
-      stack: [['Python', '#FFD43B'], ['Redis / RQ', '#FF4438'], ['Claude API', '#D97757'], ['OpenAI API', '#F0F6FC']] },
-    { idx: '02', title: 'TikTok Shop Fulfillment', color: C.cyan,
+    { idx: '01', title: 'TikTok Shop Fulfillment', color: C.purple,
       items: [
         ['From spec to live deliveries', 'Purchase queue, US warehouse receiving, shipping labels and outbound orders in one flow.'],
         ['Stock ledger', 'Reconciled against the warehouse, with restocking suggestions based on sales velocity.'],
         ['Label service for a partner', 'REST API with hashed keys and a test environment, plus per-order revenue reporting.'],
       ],
       stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['REST API', '#6DB33F'], ['Google Sheets API', '#34A853']] },
-    { idx: '03', title: 'Order & Seller Automation', color: C.cyan,
+    { idx: '02', title: 'Orders & Suppliers', color: C.cyan,
       items: [
         ['A 9-hour daily task, gone', 'Every order is routed to the right designer and reviewer automatically, every 30 minutes.'],
-        ['1–2 hours a day → one click', 'Chrome MV3 extension for sellers, run by a server-side job queue with retry and a circuit breaker.'],
-        ['Supplier integrations', 'APIs, webhooks and Google Sheets; tracking & costs flow back on their own.'],
+        ['Supplier integrations', 'APIs, webhooks and Google Sheets with duplicate-order protection; tracking & costs flow back.'],
+        ['Database-driven CRON scheduler', 'Jobs managed from an admin page: SLA, ship-by & tracking alerts.'],
       ],
-      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['Webhooks', '#F0F6FC'], ['Chrome MV3', '#4285F4']] },
+      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['Webhooks', '#F0F6FC'], ['CRON', '#22D3EE']] },
+    { idx: '03', title: 'Seller-Dashboard Extension', color: C.cyan,
+      items: [
+        ['1–2 hours a day → one click', 'Chrome MV3 extension that syncs orders, fills tracking and pulls reports.'],
+        ['Server-driven job queue', 'Per-account schedules with acknowledgement and retry.'],
+        ['Circuit breaker', 'Stops a job automatically after repeated login or verification failures.'],
+      ],
+      stack: [['JavaScript', '#F7DF1E'], ['Chrome MV3', '#4285F4'], ['PHP', '#8892BF']] },
     { idx: '04', title: 'How I Work', color: C.purple,
       items: [
         ['Start from the bottleneck', 'The step someone repeats every day beats the feature nobody asked for.'],
@@ -457,7 +457,7 @@ function buildServices() {
     ].join('\n');
   };
   const g = grid2(SERVICES, heightOf, render);
-  return doc(g.bottom + 1, 'What I can build: e-commerce back offices, integrations & scheduled jobs, automation & browser extensions, customer portals live on the web.', g.svg);
+  return doc(g.bottom + 1, 'What I can build: e-commerce back offices, integrations & scheduled jobs, automation & browser extensions, AI features in real workflows.', g.svg);
 }
 
 // ===========================================================================
@@ -522,10 +522,10 @@ function buildFeatured() {
   }
   cy += 4;
 
-  // so do vong doi hoa don
+  // so do duong di cua mot don
   const lcH = 214;
   out.push(panel(ix, cy, iw, lcH));
-  out.push(label(ix + 24, cy + 36, '// invoice lifecycle', { size: 14, color: C.gray }));
+  out.push(label(ix + 24, cy + 36, '// order to print file', { size: 14, color: C.gray }));
   const mid = cy + 48 + 71;
   const ps = 16;
   const ph = 38;
@@ -553,7 +553,7 @@ function buildFeatured() {
   ends.forEach((e) => paths.push(curve(e.cy)));
   out.push(`<g fill="none" stroke="${C.dim}" stroke-width="1.6">${paths.map((d) => `<path d="${d}" marker-end="url(#arrow)"/>`).join('')}</g>`);
 
-  // cham sang chay Draft -> Paid (nam duoi cac pill)
+  // cham sang chay Order in -> Completed (nam duoi cac pill)
   const paid = ends[0];
   const flowPath = `M${n(boxes[0].x + boxes[0].w / 2)} ${n(mid)}H${n(sx)}C${n(sx + fork * 0.5)} ${n(mid)} ${n(endX - fork * 0.55)} ${n(paid.cy)} ${n(endX - 10)} ${n(paid.cy)}H${n(endX + endW / 2)}`;
   out.push(`<circle r="4.5" fill="${C.cyan}"><animateMotion dur="3.2s" repeatCount="indefinite" path="${flowPath}"/></circle>`);
@@ -568,7 +568,7 @@ function buildFeatured() {
   cy += chips.h + pad;
 
   out.unshift(card(x, top, w, cy - top));
-  return doc(cy + 1, 'Featured project: B2B website & billing platform — from empty repo to production in about a week; 190 tests, PHPStan level 5; Laravel, Filament, MySQL, Resend.', out.join('\n'));
+  return doc(cy + 1, 'Featured project: AI-assisted design pipeline — 30,000+ personalized orders processed, about 65% with no manual work; Python, Flask, Redis/RQ, Claude and OpenAI APIs, Photoshop.', out.join('\n'));
 }
 
 // ===========================================================================
@@ -665,7 +665,7 @@ function buildBuilt() {
     text(noteLines, { x: x + 80, y: ny + 26 + 20, size: 19, lh: 30, color: C.muted, strong: C.text }),
   ].join('\n');
 
-  return doc(ny + nh + 1, "What I've built: an AI-assisted design pipeline, TikTok Shop fulfillment, order & seller automation, and how I work. Most work lives in private company repositories.", `${g.svg}\n${note}`);
+  return doc(ny + nh + 1, "What I've built: TikTok Shop fulfillment, order assignment & supplier integrations, a seller-dashboard extension, and how I work. Most work lives in private company repositories.", `${g.svg}\n${note}`);
 }
 
 // ===========================================================================
