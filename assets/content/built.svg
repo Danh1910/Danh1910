@@ -26,20 +26,20 @@
 <text class="m" x="95" y="62" font-size="22" fill="#F0F6FC" font-weight="700">TikTok Shop Fulfillment</text>
 <rect x="31" y="103" width="8" height="8" rx="2" fill="#A855F7"/>
 <text class="s" x="51" y="115" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">From spec to live deliveries</tspan></text>
-<text class="s" x="51" y="143" font-size="17" fill="#9DA7B3">Purchase queue, US warehouse receiving, shipping labels and</text>
-<text class="s" x="51" y="170" font-size="17" fill="#9DA7B3">outbound orders in one flow.</text>
+<text class="s" x="51" y="143" font-size="17" fill="#9DA7B3">Purchasing, warehouse receiving, stock and shipping in one</text>
+<text class="s" x="51" y="170" font-size="17" fill="#9DA7B3">flow.</text>
 <rect x="31" y="201" width="8" height="8" rx="2" fill="#A855F7"/>
 <text class="s" x="51" y="213" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Stock ledger</tspan></text>
-<text class="s" x="51" y="241" font-size="17" fill="#9DA7B3">Reconciled against the warehouse, with restocking</text>
-<text class="s" x="51" y="268" font-size="17" fill="#9DA7B3">suggestions based on sales velocity.</text>
+<text class="s" x="51" y="241" font-size="17" fill="#9DA7B3">Every movement recorded and reconciled against the</text>
+<text class="s" x="51" y="268" font-size="17" fill="#9DA7B3">warehouse on a schedule.</text>
 <rect x="31" y="299" width="8" height="8" rx="2" fill="#A855F7"/>
-<text class="s" x="51" y="311" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Label service for a partner</tspan></text>
-<text class="s" x="51" y="339" font-size="17" fill="#9DA7B3">REST API with hashed keys and a test environment, plus</text>
-<text class="s" x="51" y="366" font-size="17" fill="#9DA7B3">per-order revenue reporting.</text>
+<text class="s" x="51" y="311" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Restocking suggestions</tspan></text>
+<text class="s" x="51" y="339" font-size="17" fill="#9DA7B3">Based on sales velocity, with a warning to stop buying when</text>
+<text class="s" x="51" y="366" font-size="17" fill="#9DA7B3">sales slow down.</text>
 <rect x="31" y="402" width="67.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="47" cy="418" r="5" fill="#8892BF"/><text class="m" x="59" y="422.9" font-size="14" fill="#C9D1D9">PHP</text>
 <rect x="106.2" y="402" width="84" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="122.2" cy="418" r="5" fill="#5FA8E0"/><text class="m" x="134.2" y="422.9" font-size="14" fill="#C9D1D9">MySQL</text>
 <rect x="198.2" y="402" width="109.2" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="214.2" cy="418" r="5" fill="#6DB33F"/><text class="m" x="226.2" y="422.9" font-size="14" fill="#C9D1D9">REST API</text>
-<rect x="315.4" y="402" width="184.8" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="331.4" cy="418" r="5" fill="#34A853"/><text class="m" x="343.4" y="422.9" font-size="14" fill="#C9D1D9">Google Sheets API</text>
+<rect x="315.4" y="402" width="75.6" height="32" rx="16" fill="#151B23" stroke="#30363D"/><circle cx="331.4" cy="418" r="5" fill="#22D3EE"/><text class="m" x="343.4" y="422.9" font-size="14" fill="#C9D1D9">CRON</text>
 <rect x="611" y="1" width="588" height="463" rx="18" fill="url(#cardFill)" stroke="#30363D"/>
 <rect x="641" y="0.3" width="528" height="1.5" fill="url(#edge)"/>
 <rect x="641" y="31" width="46" height="46" rx="12" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text class="m" x="664" y="60" font-size="17" fill="#22D3EE" font-weight="700" text-anchor="middle">02</text>
@@ -70,7 +70,7 @@
 <text class="s" x="51" y="655" font-size="17" fill="#9DA7B3">pulls reports.</text>
 <rect x="31" y="686" width="8" height="8" rx="2" fill="#22D3EE"/>
 <text class="s" x="51" y="698" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Server-driven job queue</tspan></text>
-<text class="s" x="51" y="726" font-size="17" fill="#9DA7B3">Per-account schedules with acknowledgement and retry.</text>
+<text class="s" x="51" y="726" font-size="17" fill="#9DA7B3">Configurable schedules with acknowledgement and retry.</text>
 <rect x="31" y="757" width="8" height="8" rx="2" fill="#22D3EE"/>
 <text class="s" x="51" y="769" font-size="19" fill="#F0F6FC"><tspan fill="#F0F6FC" font-weight="600">Circuit breaker</tspan></text>
 <text class="s" x="51" y="797" font-size="17" fill="#9DA7B3">Stops a job automatically after repeated login or verification</text>

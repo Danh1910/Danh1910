@@ -109,11 +109,11 @@ const BUILT = {
   cards: [
     { idx: '01', title: 'TikTok Shop Fulfillment', color: C.purple,
       items: [
-        ['From spec to live deliveries', 'Purchase queue, US warehouse receiving, shipping labels and outbound orders in one flow.'],
-        ['Stock ledger', 'Reconciled against the warehouse, with restocking suggestions based on sales velocity.'],
-        ['Label service for a partner', 'REST API with hashed keys and a test environment, plus per-order revenue reporting.'],
+        ['From spec to live deliveries', 'Purchasing, warehouse receiving, stock and shipping in one flow.'],
+        ['Stock ledger', 'Every movement recorded and reconciled against the warehouse on a schedule.'],
+        ['Restocking suggestions', 'Based on sales velocity, with a warning to stop buying when sales slow down.'],
       ],
-      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['REST API', '#6DB33F'], ['Google Sheets API', '#34A853']] },
+      stack: [['PHP', '#8892BF'], ['MySQL', '#5FA8E0'], ['REST API', '#6DB33F'], ['CRON', '#22D3EE']] },
     { idx: '02', title: 'Orders & Suppliers', color: C.cyan,
       items: [
         ['A 9-hour daily task, gone', 'Every order is routed to the right designer and reviewer automatically, every 30 minutes.'],
@@ -124,7 +124,7 @@ const BUILT = {
     { idx: '03', title: 'Seller-Dashboard Extension', color: C.cyan,
       items: [
         ['1–2 hours a day → one click', 'Chrome MV3 extension that syncs orders, fills tracking and pulls reports.'],
-        ['Server-driven job queue', 'Per-account schedules with acknowledgement and retry.'],
+        ['Server-driven job queue', 'Configurable schedules with acknowledgement and retry.'],
         ['Circuit breaker', 'Stops a job automatically after repeated login or verification failures.'],
       ],
       stack: [['JavaScript', '#F7DF1E'], ['Chrome MV3', '#4285F4'], ['PHP', '#8892BF']] },
